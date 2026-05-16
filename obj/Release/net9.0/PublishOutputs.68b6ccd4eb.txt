@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI.exe
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\appsettings.Development.json
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\appsettings.json
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI.deps.json
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI.runtimeconfig.json
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI.pdb
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Microsoft.OpenApi.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\System.Security.Permissions.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\System.ServiceProcess.ServiceController.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\System.Windows.Extensions.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\user\Desktop\KhunMyat\Code2Deploy_HelperAPI\Code2Deploy_HelperAPI\Microsoft.Web.Administration.dll

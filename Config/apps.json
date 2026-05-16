@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "appId": "app1",
+      "folderName": "TarBerAPI",
+      "appPool": "TarBerAPI",
+      "siteName": "TarBerAPI",
+      "HealthURL" : "http://localhost:82/api/Auth/Health"
+    },
+    {
+      "appId": "app2",
+      "folderName": "AdminPortal",
+      "appPool": "MyFirstAppPool",
+      "siteName": "MyFirstAppSite",
+      "HealthURL" : "http://localhost:82/api/Auth/Health"
+
+    }
+  ]
+}
